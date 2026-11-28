@@ -4,7 +4,6 @@ import WeddingDay from "@/components/WeddingDay";
 import GroomAndBride from "@/components/GroomAndBride";
 import Gallery from "@/components/Gallery";
 import Infomation from "@/components/Infomation";
-import Account from "@/components/Account/Account";
 import Location from "@/components/Location";
 import MidImage from "@/components/MidImage";
 import IntroLoader from "@/components/IntroLoader";
@@ -30,7 +29,6 @@ export default function Home() {
         <MidImage />
         <Gallery />
         <Infomation />
-        <Account />
         <Location />
         <Footer />
       </main>
