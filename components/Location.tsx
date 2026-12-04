@@ -7,7 +7,7 @@ export default function Location() {
   const handleCopy = () => {
     navigator.clipboard.writeText("서울 강서구 강서로 388").then(
       () => alert("주소가 복사되었습니다. 😉"),
-      () => alert("주소 복사에 실패했습니다. 🥲")
+      () => alert("주소 복사에 실패했습니다. 🥲"),
     );
   };
 
@@ -56,7 +56,7 @@ export default function Location() {
       <div className="w-full max-w-md  overflow-hidden shadow-sm bg-white">
         {/* 지도 */}
         <div>
-          <div>
+          {/* <div>
             <a
               href="https://map.kakao.com/?urlX=464504.9999999995&urlY=1127990.0000000023&itemId=8700757&q=%EB%8D%94%EB%B2%A0%EB%89%B4%EC%A7%80%EC%84%9C%EC%9A%B8&srcid=8700757&map_type=TYPE_MAP&from=roughmap"
               target="_blank"
@@ -70,6 +70,21 @@ export default function Location() {
                 alt="더베뉴지서울 지도"
               />
             </a>
+          </div> */}
+          <div className="relative h-[360px] w-[640px] font-sans text-xs font-normal text-[#333]">
+            <div className="h-[360px]">
+              <a
+                href="https://map.kakao.com/?urlX=464504.9999999995&urlY=1127990.0000000023&itemId=8700757&q=%EB%8D%94%EB%B2%A0%EB%89%B4%EC%A7%80%EC%84%9C%EC%9A%B8&srcid=8700757&map_type=TYPE_MAP&from=roughmap"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  className="h-[358px] w-[638px]"
+                  src="http://t1.kakaocdn.net/roughmap/imgmap/893cfdf503dbce5a219ea9722b649ac192e0a92dbc9f4228179e966f2f3fd40c"
+                  alt="더베뉴지서울 지도"
+                />
+              </a>
+            </div>
           </div>
         </div>
 
